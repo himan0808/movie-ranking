@@ -39,7 +39,9 @@ hr {
 }
 
 .middle-container {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
   margin: auto;
   width: 55%;
 }
@@ -56,11 +58,7 @@ hr {
 }
 
 .movie {
-  margin-bottom: 40px;
-}
-
-.first, .second, .third {
-  margin-bottom: 15%;
+  margin-bottom: 18px;
 }
 
 img {
